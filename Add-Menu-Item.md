@@ -1,4 +1,4 @@
-Adding of a menu item is a breeze, and just requires some [actions]([Add-Action]) to be specified in front of the following code:
+Adding of a menu item is a breeze, and just requires some [actions](Add-Action) to be specified in front of the following code:
 
     ui.menubar.addMenu('My Menu', function(menu, parent) {
         ui.menus.addMenuItem(menu, 'myInsertText');
