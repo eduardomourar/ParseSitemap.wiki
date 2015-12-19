@@ -20,4 +20,4 @@ On this wiki it is possible to write a little documentation on plugins of the ex
 
 Here is my current plugins, updated with a the production link from rawgit to the latest version of that plugin. In other words, the _latest version link_ can be used directly in your installation of the plugin.
 
-* [insertElementWithMenu.js](//github.com/holroy/draw.io-plugins/blob/master/insertElementsWithMenu.js)
+* [parseSitemap.js](//github.com/eduardomourar/ParseSitemap/blob/master/parseSitemap.js)
